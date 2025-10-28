@@ -1,0 +1,4 @@
+#-*- mode: git-ignore -*-
+
+# dotenv environment variables file
+.env.local
